@@ -2012,5 +2012,34 @@
                 "role": "Alternative 2"
             }
         ]
+    },
+    {
+        "week": 71,
+        "people": [
+            {
+                "name": "Till Sauerwein",
+                "role": "Moderator"
+            },
+            {
+                "name": "Silvia Di Giorgio",
+                "role": "Notetaker"
+            },
+            {
+                "name": "Eva Seidlmayer",
+                "role": "Timekeeper"
+            },
+            {
+                "name": "Klaus Lippert",
+                "role": "Speaker"
+            },
+            {
+                "name": "Maryam El Ghadioui",
+                "role": "Alternative 1"
+            },
+            {
+                "name": "Vanessa Scharf",
+                "role": "Alternative 2"
+            }
+        ]
     }
 ]
