@@ -2070,5 +2070,34 @@
                 "role": "Alternative 2"
             }
         ]
+    },
+    {
+        "week": 73,
+        "people": [
+            {
+                "name": "Justine Vandendorpe",
+                "role": "Moderator"
+            },
+            {
+                "name": "Vanessa Scharf",
+                "role": "Notetaker"
+            },
+            {
+                "name": "Konrad Förstner",
+                "role": "Timekeeper"
+            },
+            {
+                "name": "Lina Junctorius",
+                "role": "Speaker"
+            },
+            {
+                "name": "Maryam El Ghadioui",
+                "role": "Alternative 1"
+            },
+            {
+                "name": "Klaus Lippert",
+                "role": "Alternative 2"
+            }
+        ]
     }
 ]
