@@ -2099,5 +2099,34 @@
                 "role": "Alternative 2"
             }
         ]
+    },
+    {
+        "week": 74,
+        "people": [
+            {
+                "name": "Silvia Di Giorgio",
+                "role": "Moderator"
+            },
+            {
+                "name": "Benjamin Wolff",
+                "role": "Notetaker"
+            },
+            {
+                "name": "Rabea Müller",
+                "role": "Timekeeper"
+            },
+            {
+                "name": "Muhammad Elhossary",
+                "role": "Speaker"
+            },
+            {
+                "name": "Natalie Kurtys",
+                "role": "Alternative 1"
+            },
+            {
+                "name": "Till Sauerwein",
+                "role": "Alternative 2"
+            }
+        ]
     }
 ]
